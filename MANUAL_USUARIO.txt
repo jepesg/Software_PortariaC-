@@ -1,0 +1,41 @@
+============================================================
+MANUAL DO USUARIO - SOFTWARE PORTARIA
+============================================================
+
+Este manual descreve as principais funcionalidades do sistema de 
+controle de portaria.
+
+1. REGISTRO DE ENTRADA/SAIDA
+----------------------------
+* Preencha o Nome, Tipo (Colaborador, Terceiro, Visitante), 
+  Documento e a Placa (opcional).
+* O campo "Porteiro" deve conter o nome de quem esta operando o sistema.
+* Clique em "REGISTRAR ENTRADA" ou "REGISTRAR SAIDA".
+* O sistema ira salvar o registro e limpar os campos automaticamente.
+
+2. CAPTURA DE FOTO
+------------------
+* Selecione a camera desejada na lista superior.
+* Clique em "Iniciar Camera".
+* Quando o visitante estiver pronto, clique em "Capturar Foto".
+* Se nao desejar usar foto, clique em "Limpar / Sem Foto".
+* A foto sera salva junto com o registro de entrada/saida.
+
+3. BUSCA E REUTILIZACAO DE DADOS
+--------------------------------
+* Digite o nome ou parte do nome e clique em "Buscar/Novo".
+* Se a pessoa ja tiver cadastro, os campos de Documento, Tipo e 
+  Placa serao preenchidos automaticamente.
+* A foto mais recente desta pessoa tambem sera carregada na tela.
+
+4. HISTORICO
+------------
+* Acesse a aba "Historico" para ver todos os registros realizados.
+* Clique em "Atualizar" para carregar os ultimos dados do banco.
+* Utilize o botao "Exportar CSV" para gerar um arquivo Excel 
+  com todos os registros para relatorios.
+
+5. SUPORTE
+----------
+Desenvolvido por LunaTech @2026
+============================================================

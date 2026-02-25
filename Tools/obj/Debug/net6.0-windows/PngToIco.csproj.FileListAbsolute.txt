@@ -1,0 +1,14 @@
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\Tools\bin\Debug\net6.0-windows\PngToIco.exe
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\Tools\bin\Debug\net6.0-windows\PngToIco.deps.json
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\Tools\bin\Debug\net6.0-windows\PngToIco.runtimeconfig.json
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\Tools\bin\Debug\net6.0-windows\PngToIco.dll
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\Tools\bin\Debug\net6.0-windows\PngToIco.pdb
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\Tools\obj\Debug\net6.0-windows\PngToIco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\Tools\obj\Debug\net6.0-windows\PngToIco.AssemblyInfoInputs.cache
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\Tools\obj\Debug\net6.0-windows\PngToIco.AssemblyInfo.cs
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\Tools\obj\Debug\net6.0-windows\PngToIco.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\Tools\obj\Debug\net6.0-windows\PngToIco.dll
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\Tools\obj\Debug\net6.0-windows\refint\PngToIco.dll
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\Tools\obj\Debug\net6.0-windows\PngToIco.pdb
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\Tools\obj\Debug\net6.0-windows\PngToIco.genruntimeconfig.cache
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\Tools\obj\Debug\net6.0-windows\ref\PngToIco.dll

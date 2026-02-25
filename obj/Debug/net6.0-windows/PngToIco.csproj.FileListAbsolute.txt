@@ -1,0 +1,4 @@
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\obj\Debug\net6.0-windows\PngToIco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\obj\Debug\net6.0-windows\PngToIco.AssemblyInfoInputs.cache
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\obj\Debug\net6.0-windows\PngToIco.AssemblyInfo.cs
+C:\Users\User\Documents\Backup\Guilherme\SoftwarePortaria_C#\obj\Debug\net6.0-windows\PngToIco.csproj.CoreCompileInputs.cache
